@@ -1,1 +1,9 @@
-{"$schema":"../gen/schemas/desktop-schema.json","identifier":"default","windows":["main"],"permissions":["core:default"]}
+{
+  "identifier": "default",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default"
+  ]
+}

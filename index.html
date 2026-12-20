@@ -1,0 +1,35 @@
+<!doctype html><html lang="id"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>MiniBrowser</title><link rel="stylesheet" href="/src/style.css"/></head>
+<body>
+<div id="tabs"></div>
+<div id="bar">
+ <button id="back">←</button><button id="fwd">→</button><button id="reload">⟳</button><button id="home">⌂</button>
+ <input id="url" placeholder="Cari atau ketik URL: youtube.com"/>
+ <button id="go">Buka</button>
+ <button id="regionBtn" title="Region VPN">🌐 Auto</button>
+</div>
+<div id="regionPanel" class="hidden">
+ <b>Region & Time Zone</b>
+ <label>Mode <select id="mode"><option value="auto">Auto ikut VPN</option><option value="manual">Manual</option><option value="off">Off (asli)</option></select></label>
+ <label>Manual <select id="manual">
+  <option value="America/New_York|en-US|40.7128|-74.0060|US">🇺🇸 US - New York</option>
+  <option value="America/Los_Angeles|en-US|34.0522|-118.2437|US">🇺🇸 US - Los Angeles</option>
+  <option value="Asia/Singapore|en-SG|1.3521|103.8198|SG">🇸🇬 Singapore</option>
+  <option value="Asia/Tokyo|ja-JP|35.6762|139.6503|JP">🇯🇵 Japan - Tokyo</option>
+  <option value="Asia/Jakarta|id-ID|-6.2088|106.8456|ID">🇮🇩 Indonesia - Jakarta</option>
+  <option value="Europe/London|en-GB|51.5074|-0.1278|GB">🇬🇧 UK - London</option>
+ </select></label>
+ <div id="regionInfo">Mengecek IP VPN...</div>
+ <button id="refreshRegion">⟳ Refresh Region VPN</button>
+</div>
+<div id="shortcuts">
+ <button data-url="https://youtube.com">▶ YouTube</button>
+ <button data-url="https://google.com">G Google</button>
+ <button data-url="https://wikipedia.org">W Wikipedia</button>
+ <button data-url="https://github.com">GitHub</button>
+ <button data-url="https://x.com">X</button>
+ <button data-url="https://tiktok.com">TikTok</button>
+</div>
+<p class="note">Di versi EXE/APK, tab web dibuka sebagai WebView native Tauri (bukan iframe), jadi semua situs bisa dibuka & login.</p>
+<script type="module" src="/src/main.js"></script>
+</body></html>

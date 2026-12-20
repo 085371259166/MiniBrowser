@@ -1,0 +1,1 @@
+Taruh icon.png 1024x1024 di sini, lalu: npm run tauri icon src-tauri/icons/icon.png
